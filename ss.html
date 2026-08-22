@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>బైబిల్ విషయాలు</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+@font-face {
+    font-family: "PottiFont";
+    src: url("SS.ttf") format("truetype");
+}
+
+body{
+
+    margin:0;
+    min-height:100vh;
+
+    font-family: "PottiFont", sans-serif;
+
+    background-image:
+        radial-gradient(
+            circle at 15% 10%,
+            rgba(255,215,100,.12),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #071426,
+            #142b48,
+            #081526
+        );
+
+    color:white;
+}
+
+/* TOP HEADING */
+
+.header{
+    width:100%;
+    height:80px;
+
+    padding:20px 12px;
+
+    text-align:center;
+
+    background-image:
+    
+    
+        linear-gradient(
+            135deg,
+            #071323,
+            #102944,
+            #071323
+        );
+
+    border-bottom:3px solid #d9ad35;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,.5);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.header-title{
+    font-size:40px;
+    font-weight:800;
+
+    color;yellow;
+
+    text-shadow:
+        0 2px 4px #000,
+        0 0 10px rgba(255,215,100,.25);
+}
+
+.header-line{
+    width:130px;
+    height:2px;
+
+    margin:9px auto 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #e8c34f,
+            transparent
+        );
+}
+
+
+/* MAIN */
+
+.main{
+    padding:50px 20px 25px;
+    text-align:center;
+}
+
+.main-title{
+    font-size:45px;
+    font-weight:900;
+
+    margin:0 0 12px;
+
+    color:white;
+
+    text-shadow:
+        0 3px 6px #000;
+}
+
+.subtitle{
+    font-size:20px;
+
+    color:white ;
+
+    margin-bottom:38px;
+}
+
+
+/* BUTTON */
+
+.topic-button{
+
+    width:100%;
+    max-width:500px;
+
+    height:70px;
+
+    margin:0 auto 24px;
+
+    display:flex;
+    align-items:center;
+
+    border:2px solid #d9b34c;
+
+    border-radius:22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #172b47,
+            #10213a,
+            #172d4b
+        );
+
+    color:white;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 7px 18px rgba(0,0,0,.45),
+        inset 0 0 15px
+        rgba(255,215,100,.04);
+
+    transition:.2s;
+
+    font-family:inherit;
+}
+
+.topic-button:active{
+    transform:scale(.96);
+}
+
+
+/* ICON */
+
+.icon{
+
+    width:65px;
+    height:65px;
+
+    margin-left:10px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border:2px solid #d9b34c;
+
+    border-radius:50%;
+
+    background:#0b1c31;
+
+    font-size:34px;
+
+    flex-shrink:0;
+}
+
+
+/* TEXT */
+
+.topic-text{
+
+    flex:1;
+
+    text-align:center ;
+
+    margin-left:18px;
+
+    font-size:30px;
+
+    font-weight:900;
+
+    line-height:1.25;
+
+    text-shadow:
+        0 2px 4px #000;
+}
+
+
+/* ARROW */
+
+.arrow{
+
+    font-size:38px;
+
+    color:#f3c94f;
+
+    margin-right:17px;
+}
+
+
+/* FOOTER */
+
+.footer{
+
+    text-align:center;
+
+    margin-top:75px;
+
+    padding-bottom:20px;
+
+    color:#b7c0cc;
+
+    font-size:14px;
+}
+
+
+
+@font-face {
+    font-family: "PottiFont";
+    src: url("SS.ttf") format("truetype");
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+
+    font-family:"PottiFont", sans-serif;
+
+    background:
+        linear-gradient(
+           135deg,
+           #00FF00,
+           #0000FF,
+           #FFFF00
+
+        );
+
+    color:white ;
+    </style>
+   
+    
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- TOP HEADING -->
+
+<div class="header">
+
+    <div class="header-title">
+         బైబిల్ విషయాలు
+    </div>
+
+    <div class="header-line"></div>
+
+</div>
+
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+    <div class="main-title">
+    
+    </div>
+
+    <div class="subtitle">
+       
+    </div>
+
+
+    <!-- బైబిల్ పాటలు -->
+
+    <button
+        class="topic-button"
+        onclick="location.href='Home.html'"
+    >
+
+        <div class=>
+         
+        </div>
+
+        <div class="topic-text">
+            బైబిల్ పాటాలు
+        </div>
+
+        <div class="arrow">
+            ›
+        </div>
+
+    </button>
+
+
+    <!-- 66 పుస్తకాలు -->
+
+    <button
+        class="topic-button"
+        onclick="location.href='index.html'"
+    >
+
+        <div class="">
+          
+        </div>
+
+        <div class="topic-text">
+            66 పుస్తకాలు
+        </div>
+
+        <div class="arrow">
+            ›
+        </div>
+
+    </button>
+    
+
+</div>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+    ✝ దేవుని వాక్యాన్ని నేర్చుకుందాం ✝
+
+</div>
+
+
+</body>
+</html>

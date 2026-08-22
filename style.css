@@ -1,0 +1,148 @@
+/* ===== 3D Premium Side Menu ===== */
+
+.sidebar{
+    position:fixed;
+    top:0;
+    left:-320px;
+    width:300px;
+    height:100%;
+    background:linear-gradient(180deg,#0f172a,#1e3a8a);
+    transition:0.4s;
+    overflow-y:auto;
+    z-index:9999;
+    border-top-right-radius:25px;
+    border-bottom-right-radius:25px;
+    box-shadow:10px 0 30px rgba(0,0,0,.4);
+}
+
+.sidebar.active{
+    left:0;
+}
+
+.profile{
+    text-align:center;
+    padding:30px 20px;
+    color:#fff;
+    border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+.profile h2{
+    margin:0;
+    font-size:28px;
+}
+
+.profile p{
+    margin-top:8px;
+    color:#cbd5e1;
+}
+
+.sidebar a{
+    display:block;
+    padding:18px 22px;
+    color:#fff;
+    text-decoration:none;
+    font-size:18px;
+    border-left:4px solid transparent;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,.12);
+    border-left:4px solid #38bdf8;
+    padding-left:30px;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:-10px -10px;
+    background:#1565c0;
+    color:#fff;
+    position:sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.icon{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#fff;
+    color:#1565c0;
+    font-size:24px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.icon:hover{
+    transform:scale(1.1);
+}
+
+.search{
+    width:90%;
+    margin:20px auto;
+}
+
+.search input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:25px;
+    font-size:15px;
+    outline:none;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.container{
+    width:92%;
+    margin:20px auto;
+}
+
+.card{
+    background:#fff;
+    border-radius:20px;
+    padding:20px;
+    margin-bottom:15px;
+    cursor:pointer;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(21,101,192,.35);
+}
+
+.card h2{
+    margin:0;
+    color:#1565c0;
+    font-size:22px;
+}
+
+.card p{
+    color:#666;
+    margin-top:8px;
+}
+
+.footer{
+    text-align:center;
+    padding:30px;
+    color:#555;
+}
+
+.dark{
+    background:#111827;
+}
+
+.dark .card{
+    background:#1f2937;
+}
+
+.dark .card h2,
+.dark .card p,
+.dark .footer{
+    color:#fff;
+}

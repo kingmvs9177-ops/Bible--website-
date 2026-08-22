@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>బైబిల్ లోని అంశాలు</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Nirmala UI","Noto Sans Telugu",sans-serif;
+}
+
+body{
+min-height:100vh;
+background:#07111f;
+color:white;
+transition:.4s;
+overflow-x:hidden;
+}
+
+/* TOP BAR */
+
+.topbar{
+position:sticky;
+top:0;
+z-index:1000;
+
+width:100%;
+min-height:75px;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:8px 10px;
+
+background:linear-gradient(
+90deg,#0758c9,#0878e8,#0758c9
+);
+
+border-bottom:1px solid greenyellow;
+
+box-shadow:0 0 20px rgba(0,140,255,.7);
+}
+
+.home-btn,
+.night-btn{
+width:50px;
+height:50px;
+
+border:2px solid white ;
+border-radius:50%;
+
+background:#061528;
+color:white ;
+
+font-size:23px;
+
+cursor:pointer;
+
+box-shadow:0 0 15px rgba(0,140,255,.7);
+}
+
+.title{
+flex:1;
+
+text-align:center;
+
+font-size:23px;
+font-weight:bold;
+
+text-shadow:0 2px 5px #000;
+
+padding:0 8px;
+}
+
+/* SEARCH */
+
+.search{
+padding:15px 10px;
+}
+
+.search input{
+width:100%;
+
+padding:15px 20px;
+
+border-radius:30px;
+
+border:1px solid gold;
+
+outline:none;
+
+font-size:18px;
+
+background:#0b1b30;
+
+color:white;
+
+box-shadow:0 0 12px rgba(0,140,255,.4);
+}
+
+.search input::placeholder{
+color:#b8c9dc;
+}
+
+/* TOPICS */
+
+.container{
+padding:5px 10px 30px;
+}
+
+.topic{
+width:100%;
+
+padding:18px 16px;
+
+margin-bottom:13px;
+
+border:2px solid white ;
+
+border-radius:18px;
+
+background:linear-gradient(
+145deg,#0b1b30,#071525
+);
+
+box-shadow:
+0 4px 15px rgba(0,0,0,.4),
+0 0 8px rgba(0,140,255,.25);
+
+cursor:pointer;
+
+transition:.25s;
+}
+
+.topic:active{
+transform:scale(.97);
+}
+
+.topic-number{
+display:inline-flex;
+
+width:35px;
+height:35px;
+
+align-items:center;
+justify-content:center;
+
+margin-right:8px;
+
+border-radius:50%;
+
+background:#0878e8;
+
+font-size:17px;
+font-weight:bold;
+}
+
+.topic-title{
+font-size:20px;
+font-weight:bold;
+line-height:1.5;
+}
+
+.topic:hover{
+box-shadow:
+0 5px 20px rgba(0,140,255,.5),
+0 0 15px rgba(0,140,255,.3);
+}
+
+
+/* LIGHT MODE */
+
+.light{
+background:#f3f8ff;
+color:gold ;
+border-radius: 1px;color:gold ;
+}
+
+.light .topic{
+background:white;
+color:black ;
+
+box-shadow:0 4px 15px rgba(0,0,0,.15);
+}
+
+.light .search input{
+background:white;
+color:#111;
+}
+
+.light .search input::placeholder{
+color:#666;
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+.title{
+font-size:20px;
+}
+
+.home-btn,
+.night-btn{
+width:46px;
+height:46px;
+font-size:20px;
+}
+
+.topic-title{
+font-size:19px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+
+<button
+class="home-btn"
+onclick="location.href='Home.html">
+🏠
+</button>
+
+<div class="title">
+📖 బైబిల్ లోని అంశాలు
+</div>
+
+<button
+class="night-btn"
+onclick="toggleNight()">
+🌙
+</button>
+
+</div>
+
+
+<!-- SEARCH -->
+
+<div class="search">
+
+<input
+type="text"
+id="search"
+placeholder="🔍 అంశాన్ని వెతకండి..."
+onkeyup="searchTopics()">
+
+</div>
+
+
+<!-- TOPICS -->
+
+<div class="container" id="topics">
+
+
+<div class="topic"
+onclick="location.href='prapancha vintha.html'">
+
+<span class="topic-number">1</span>
+
+<span class="topic-title">
+ప్రపంచ వింత నరుడా? నరుడు నిర్మాణాలా?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='devuni ayudalu.html'">
+
+<span class="topic-number">2</span>
+
+<span class="topic-title">
+దేవుని ఆయుధాలు
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='devuni manasu.html'">
+
+<span class="topic-number">3</span>
+
+<span class="topic-title">
+దేవుని మనసు
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='devuni istam.html'">
+
+<span class="topic-number">4</span>
+
+<span class="topic-title">
+దేవుని ఇష్టం ఏమిటి
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='devudu neeku ichina.html'">
+
+<span class="topic-number">5</span>
+
+<span class="topic-title">
+దేవుడు నీకిచ్చిన పని చేయుచున్నావా?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='kristhadainadku badala.html'">
+
+<span class="topic-number">6</span>
+
+<span class="topic-title">
+క్రైస్తవుడైనందుకు బాధలా?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='boodidayye.html'">
+
+<span class="topic-number">7</span>
+
+<span class="topic-title">
+బుడిదయ్యే భూమితో అంతరిక్షం అంతరిస్తుందా?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='suvartha.html'">
+
+<span class="topic-number">8</span>
+
+<span class="topic-title">
+సువార్త అనగానేమి? దానిని ఎలా ప్రకటించాలి?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='bible anaganemi.html'">
+
+<span class="topic-number">9</span>
+
+<span class="topic-title">
+బైబిల్ అనగానేమి? దానిని ఎలా ప్రకటించాలి?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='anni icchina devudu.html'">
+
+<span class="topic-number">10</span>
+
+<span class="topic-title">
+అన్ని ఇచ్చిన దేవుడు తండ్రిగా నిన్నేమి అడుగుచున్నాడు?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='yesukresthe.html'">
+
+<span class="topic-number">11</span>
+
+<span class="topic-title">
+ఏసుక్రీస్తు వారు మూడు రాత్రింబవళ్లు సమాధిలో ఉన్నాడా?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='paralokamlo yuddam.html'">
+
+<span class="topic-number">12</span>
+
+<span class="topic-title">
+పరలోకమందు యుద్ధం ఎందుకు జరిగింది?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='nijamain aaradhana.html'">
+
+<span class="topic-number">13</span>
+
+<span class="topic-title">
+ఏది నిజమైన ఆరాధన
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='chanipothe brathukunda.html'">
+
+<span class="topic-number">14</span>
+
+<span class="topic-title">
+చనిపోతే బ్రతుకుందా
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='yavaree jayashali.html'">
+
+<span class="topic-number">15</span>
+
+<span class="topic-title">
+ఎవరీ జయశాలి?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='naaluka agniya.html'">
+
+<span class="topic-number">16</span>
+
+<span class="topic-title">
+నాలుక అగ్నియే?
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='viswasam.html'">
+
+<span class="topic-number">17</span>
+
+<span class="topic-title">
+విశ్వాసం అనగానేమి
+</span>
+
+</div>
+
+
+<div class="topic"
+onclick="location.href='maraninchina.html'">
+
+<span class="topic-number">18</span>
+
+<span class="topic-title">
+మరణించిన వారు ఏమవుతున్నారు?
+</span>
+
+</div>
+
+
+</div>
+
+
+<script>
+
+function toggleNight(){
+
+document.body.classList.toggle("light");
+
+}
+
+
+function searchTopics(){
+
+let input =
+document.getElementById("search")
+.value
+.toLowerCase();
+
+let topics =
+document.getElementsByClassName("topic");
+
+for(let i=0;i<topics.length;i++){
+
+let text =
+topics[i].innerText.toLowerCase();
+
+if(text.includes(input)){
+
+topics[i].style.display="block";
+
+}else{
+
+topics[i].style.display="none";
+
+}
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

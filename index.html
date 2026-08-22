@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>పవిత్ర బైబిల్ అధ్యయనం</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Nirmala UI",sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:url("jesus2.png") no-repeat center center;
+background-size:cover;
+overflow:hidden;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.45);
+}
+
+.box{
+position:relative;
+z-index:2;
+text-align:center;
+animation:zoom 1.8s ease;
+}
+
+@keyframes zoom{
+0%{
+opacity:0;
+transform:scale(.7);
+}
+100%{
+opacity:1;
+transform:scale(1);
+}
+}
+
+.logo{
+font-size:85px;
+margin-bottom:15px;
+animation:float 3s infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+
+h1{
+color:#fff;
+font-size:42px;
+text-shadow:3px 3px 10px #000;
+margin-bottom:15px;
+}
+
+p{
+color:#fff;
+font-size:20px;
+text-shadow:2px 2px 8px #000;
+margin-bottom:35px;
+}
+
+button{
+padding:18px 65px;
+font-size:24px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+color:white;
+background:linear-gradient(45deg,#005eff,#00cfff);
+box-shadow:0 0 25px cyan;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 0 40px white;
+}
+
+.footer{
+position:absolute;
+bottom:20px;
+width:100%;
+text-align:center;
+color:white;
+font-size:16px;
+text-shadow:2px 2px 8px black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="box">
+
+<div class="logo"></div>
+
+<h1>పవిత్ర బైబిల్ అధ్యయనం</h1>
+
+<p>దేవుని వాక్యాన్ని తెలుసుకొని ఆత్మీయంగా ఎదగండి</p>
+
+<button onclick="location.href='ss.html'">
+ENTER
+</button>
+
+</div>
+
+<div class="footer">
+© 2026 Bible Study
+</div>
+
+<script>
+document.addEventListener("keydown",function(e){
+if(e.key==="Enter"){
+location.href="ss.html";
+}
+});
+</script>
+
+</body>
+</html>

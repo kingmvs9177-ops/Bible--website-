@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>దేవుడు నీకిచ్చిన పని చేయుచున్నావా?</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Nirmala UI","Noto Sans Telugu",sans-serif;
+}
+
+body{
+min-height:100vh;
+background:#07111f;
+color:white;
+transition:.4s;
+overflow-x:hidden;
+}
+
+/* TOP BAR */
+
+.topbar{
+width:100%;
+height:75px;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:8px 10px;
+
+background:linear-gradient(
+90deg,#0758c9,#0878e8,#0758c9
+);
+
+border-bottom:2px solid #168cff;
+
+box-shadow:0 0 20px rgba(0,140,255,.7);
+
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.home-btn,
+.circle-btn{
+width:50px;
+height:50px;
+
+border:2px solid #42aaff;
+border-radius:50%;
+
+background:#061528;
+color:white;
+
+font-size:23px;
+cursor:pointer;
+
+box-shadow:0 0 15px rgba(0,140,255,.7);
+}
+
+.title{
+flex:1;
+
+text-align:center;
+
+font-size:21px;
+font-weight:bold;
+
+color:white;
+
+text-shadow:0 2px 5px #000;
+
+padding:0 6px;
+}
+
+.right{
+display:flex;
+gap:6px;
+}
+
+/* CONTENT */
+
+.container{
+width:100%;
+padding:15px 8px 95px;
+}
+
+/* MATTER BORDER */
+
+.matter-slider{
+width:100%;
+
+padding:22px 15px;
+
+border:3px solid #168cff;
+
+border-radius:25px;
+
+background:linear-gradient(
+145deg,#071525,#0b1b30
+);
+
+box-shadow:
+0 0 8px #168cff,
+0 0 25px rgba(0,140,255,.65),
+inset 0 0 25px rgba(0,100,255,.12);
+}
+
+/* MATTER */
+
+.matter{
+width:100%;
+
+font-size:22px;
+line-height:1.8;
+
+text-align:left;
+
+color:white;
+
+word-wrap:break-word;
+overflow-wrap:break-word;
+}
+
+.matter p{
+margin-bottom:22px;
+}
+
+/* LINE */
+
+.line{
+width:100%;
+height:2px;
+
+margin:20px 0;
+
+background:rgba(255,255,255,.25);
+}
+
+/* VERSE */
+
+.verse{
+display:inline-block;
+
+padding:7px 14px;
+
+margin-bottom:8px;
+
+border-radius:25px;
+
+background:linear-gradient(
+90deg,#0879ed,#28a4ff
+);
+
+color:white;
+
+font-weight:bold;
+
+font-size:18px;
+
+box-shadow:0 0 15px rgba(0,140,255,.7);
+}
+
+/* BOTTOM */
+
+.bottom-bar{
+position:fixed;
+
+left:0;
+bottom:0;
+
+width:100%;
+height:75px;
+
+display:flex;
+
+justify-content:space-around;
+align-items:center;
+
+background:#061a36;
+
+border-top:2px solid #168cff;
+
+box-shadow:0 -5px 25px rgba(0,100,255,.4);
+
+z-index:1000;
+}
+
+.bottom-btn{
+background:none;
+border:none;
+
+color:white;
+
+text-align:center;
+
+font-size:15px;
+
+cursor:pointer;
+}
+
+.bottom-icon{
+width:42px;
+height:42px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+margin:auto;
+
+border:2px solid white;
+border-radius:50%;
+
+font-size:19px;
+}
+
+/* LIGHT MODE */
+
+.light{
+background:#f4f8ff;
+color:#111;
+}
+
+.light .matter-slider{
+background:white;
+border-color:#0878e8;
+}
+
+.light .matter{
+color:#111;
+}
+
+.light .line{
+background:#777;
+}
+
+.light .bottom-bar{
+background:#e8f2ff;
+}
+
+.light .bottom-btn{
+color:#111;
+}
+
+.light .bottom-icon{
+border-color:#111;
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+.topbar{
+height:72px;
+}
+
+.home-btn,
+.circle-btn{
+width:47px;
+height:47px;
+font-size:21px;
+}
+
+.title{
+font-size:19px;
+}
+
+.matter-slider{
+padding:18px 12px;
+border-radius:22px;
+}
+
+.matter{
+font-size:21px;
+line-height:1.8;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+
+<button
+class="home-btn"
+onclick="location.href='home.html'">
+🏠
+</button>
+
+<div class="title">
+దేవుడు నీకిచ్చిన పని చేయుచున్నావా?
+</div>
+
+<div class="right">
+
+<button
+class="circle-btn"
+onclick="toggleNight()">
+🌙
+</button>
+
+<button
+class="circle-btn"
+onclick="location.href='kristhadainadku badala.html'">
+➡️
+</button>
+
+</div>
+
+</div>
+
+
+<!-- MATTER -->
+
+<div class="container">
+
+<div class="matter-slider">
+
+<div class="matter">
+
+<!-- మీ పూర్తి Matter ఇక్కడ పెట్టండి -->
+
+<p>
+ఇక్కడ “దేవుడు నీకిచ్చిన పని చేయుచున్నావా?” అనే అంశానికి సంబంధించిన మీ పూర్తి విషయాన్ని వ్రాయండి.
+</p>
+
+<p>
+దేవుడు ప్రతి ఒక్కరికీ ఇచ్చిన బాధ్యత ఏమిటి?
+దేవుడు మనకు అప్పగించిన పనిని మనము
+నమ్మకంగా చేస్తున్నామా?
+అనే విషయాలను ఇక్కడ వివరించండి.
+</p>
+
+<div class="line"></div>
+
+<p>
+
+<span class="verse">
+బైబిల్ వాక్యం
+</span>
+
+మీకు కావలసిన బైబిల్ వాక్యాన్ని మరియు దాని వివరణను ఇక్కడ పెట్టండి.
+
+</p>
+
+<p>
+మీ పూర్తి matterను ఇక్కడ paragraphలుగా పెట్టండి.
+మొత్తం విషయం ఒకే పెద్ద blue borderలో కనిపిస్తుంది.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- BOTTOM BAR -->
+
+<div class="bottom-bar">
+
+<button
+class="bottom-btn"
+onclick="decreaseFont()">
+
+<div class="bottom-icon">
+A−
+</div>
+
+చిన్నది
+
+</button>
+
+
+<button
+class="bottom-btn"
+onclick="increaseFont()">
+
+<div class="bottom-icon">
+A+
+</div>
+
+పెద్దది
+
+</button>
+
+
+<button
+class="bottom-btn"
+onclick="location.reload()">
+
+<div class="bottom-icon">
+🔄
+</div>
+
+Refresh
+
+</button>
+
+</div>
+
+
+<script>
+
+function toggleNight(){
+
+document.body.classList.toggle("light");
+
+}
+
+let fontSize = 22;
+
+function increaseFont(){
+
+if(fontSize < 32){
+
+fontSize += 2;
+
+document.querySelector(".matter").style.fontSize =
+fontSize + "px";
+
+}
+
+}
+
+function decreaseFont(){
+
+if(fontSize > 16){
+
+fontSize -= 2;
+
+document.querySelector(".matter").style.fontSize =
+fontSize + "px";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

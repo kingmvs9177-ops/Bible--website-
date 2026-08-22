@@ -1,0 +1,162 @@
+/* ===== Premium Bible Reading Style ===== */
+
+body{
+    margin:0;
+    font-family:'Nirmala UI',sans-serif;
+    background:linear-gradient(135deg,#eef6ff,#ffffff);
+    color:#222;
+    line-height:1.5;
+}
+
+/* Header */
+
+.topbar{
+    position:sticky;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:-10px -10px;
+    background:#1565c0;
+    color:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    z-index:1000;
+}
+
+/* Buttons */
+
+.icon{
+    width:32px;
+    height:32px;
+    border:none;
+    border-radius:50%;
+    background:0;
+    color:#ffff;
+    font-size:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.icon:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 15px #64b5f6;
+}
+
+/* Title */
+
+.page-title{
+    width:50%;
+    margin:25px auto;
+    background:linear-gradient(90deg,#1565c0,#42a5f5);
+    color:#fff;
+    padding:18px;
+    border-radius:15px;
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+/* Reading Box */
+
+.content{
+    width:70%;
+    margin:20px auto;
+    background:#fff;
+    border-radius:25px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.content p{
+    font-size:30px;
+    text-align:justify;
+    margin-bottom:20px;
+}
+
+/* Bible Verse */
+
+.verse{
+    background:#e3f2fd;
+    border-left:6px solid #1565c0;
+    padding:18px;
+    margin:20px 0;
+    border-radius:12px;
+    font-weight:bold;
+    color:#0d47a1;
+}
+
+/* Previous & Next */
+
+.navigation{
+    display:flex;
+    justify-content:space-between;
+    width:90%;
+    margin:30px auto;
+}
+
+.navigation a{
+    text-decoration:none;
+    background:#1565c0;
+    color:#fff;
+    padding:14px 24px;
+    border-radius:30px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.navigation a:hover{
+    background:#0d47a1;
+    transform:translateY(-3px);
+}
+
+/* Dark Mode */
+
+.dark{
+    background:#111827;
+    color:#fff;
+}
+
+.dark .content{
+    background:#1f2937;
+}
+
+.dark.page-title{
+    background:#0d47a1;
+}
+
+.dark.verse{
+    background:#263238;
+    color:#fff;
+}
+.topbar{
+    height:40px;              /* Header చిన్నగా */
+    padding:10px 15px;
+    background:#1565c0;
+}
+
+.topbar h1{
+    font-size:20px;
+    margin:0 8px;
+    flex:1;
+    text-align:center;
+    color:#fff;
+    background:transparent ;
+    white-space:normal;
+    overflow:visible;
+    text-overflow:clip;
+    word-break:break-word;
+}
+.icon{
+    width:45px;
+    height:45px;
+    font-size:22px;
+}
+.verse-ref{
+    color:#ffffff;
+    background:linear-gradient(90deg,#1565c0,#42a5f5);
+    padding:5px 12px;
+    border-radius:10px;
+    font-weight:bold;
+    box-shadow:0 4px 9px rgba(0,0,0,.2);
+}

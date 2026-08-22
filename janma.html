@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>మనిషి జన్మ ఎందుకు</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Nirmala UI","Noto Sans Telugu",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#07111f;
+    color:white;
+    overflow-x:hidden;
+    transition:.4s;
+}
+
+/* TOP BAR */
+
+.topbar{
+    width:100%;
+    height:80px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:8px 12px;
+
+    background:linear-gradient(
+        90deg,
+        #0758c9,
+        #0878e8,
+        #0758c9
+    );
+
+    border-bottom:2px solid #168cff;
+
+    box-shadow:0 0 20px rgba(0,140,255,.7);
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* HOME */
+
+.home-btn{
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:#116bd5;
+    font-size:30px;
+    cursor:pointer;
+
+    box-shadow:0 0 20px rgba(0,150,255,.8);
+}
+
+/* TITLE */
+
+.page-title{
+    flex:1;
+    text-align:center;
+    font-size:27px;
+    font-weight:bold;
+    color:white;
+    text-shadow:0 2px 5px #000;
+}
+
+/* RIGHT */
+
+.right-buttons{
+    display:flex;
+    gap:8px;
+}
+
+.circle-btn{
+    width:55px;
+    height:55px;
+
+    border:2px solid #42aaff;
+    border-radius:50%;
+
+    background:#061528;
+    color:white;
+
+    font-size:25px;
+    cursor:pointer;
+
+    box-shadow:0 0 15px rgba(0,140,255,.7);
+}
+
+/* CONTENT */
+
+.container{
+    width:100%;
+    padding:18px 12px 100px;
+}
+
+/* MATTER BORDER */
+
+.matter-slider{
+    width:100%;
+
+    padding:25px 18px;
+
+    border:3px solid #168cff;
+    border-radius:28px;
+
+    background:linear-gradient(
+        145deg,
+        #071525,
+        #0b1b30
+    );
+
+    box-shadow:
+        0 0 8px #168cff,
+        0 0 25px rgba(0,140,255,.65),
+        inset 0 0 25px rgba(0,100,255,.12);
+
+    overflow:hidden;
+}
+
+/* MATTER */
+
+.matter{
+    width:100%;
+    color:white;
+
+    font-size:23px;
+    line-height:1.75;
+
+    text-align:left;
+
+    word-wrap:break-word;
+    overflow-wrap:break-word;
+}
+
+.matter p{
+    margin-bottom:24px;
+}
+
+/* VERSE */
+
+.verse{
+    display:inline-block;
+
+    padding:8px 18px;
+    margin:8px 8px 8px 0;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+        90deg,
+        #0879ed,
+        #28a4ff
+    );
+
+    color:white;
+    font-weight:bold;
+    font-size:20px;
+
+    box-shadow:0 0 15px rgba(0,140,255,.7);
+}
+
+/* LINE */
+
+.line{
+    width:100%;
+    height:2px;
+    margin:20px 0;
+    background:rgba(255,255,255,.25);
+}
+
+/* BOTTOM */
+
+.bottom-bar{
+    position:fixed;
+
+    bottom:0;
+    left:0;
+
+    width:100%;
+    height:78px;
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+    background:#061a36;
+
+    border-top:2px solid #168cff;
+
+    box-shadow:0 -5px 25px rgba(0,100,255,.4);
+
+    z-index:1000;
+}
+
+.bottom-btn{
+    background:none;
+    border:none;
+
+    color:white;
+    text-align:center;
+
+    cursor:pointer;
+    font-size:16px;
+}
+
+.bottom-icon{
+    width:45px;
+    height:45px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:auto;
+
+    border:2px solid white;
+    border-radius:50%;
+
+    font-size:20px;
+}
+
+/* LIGHT MODE */
+
+.light{
+    background:#f4f8ff;
+    color:#111;
+}
+
+.light .matter-slider{
+    background:white;
+    border-color:#0878e8;
+
+    box-shadow:
+        0 0 10px #168cff,
+        0 0 20px rgba(0,140,255,.4);
+}
+
+.light .matter{
+    color:#111;
+}
+
+.light .line{
+    background:#777;
+}
+
+.light .bottom-bar{
+    background:#e8f2ff;
+}
+
+.light .bottom-btn{
+    color:#111;
+}
+
+.light .bottom-icon{
+    border-color:#111;
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+    .topbar{
+        height:72px;
+        padding:7px;
+    }
+
+    .home-btn,
+    .circle-btn{
+        width:48px;
+        height:48px;
+        font-size:23px;
+    }
+
+    .page-title{
+        font-size:23px;
+    }
+
+    .container{
+        padding:14px 7px 95px;
+    }
+
+    .matter-slider{
+        padding:20px 13px;
+        border-radius:22px;
+    }
+
+    .matter{
+        font-size:22px;
+        line-height:1.75;
+    }
+
+    .verse{
+        font-size:18px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+
+<button
+class="home-btn"
+onclick="location.href='home.html'">
+🏠
+</button>
+
+<div class="page-title">
+మనిషి జన్మ ఎందుకు
+</div>
+
+<div class="right-buttons">
+
+<button
+class="circle-btn"
+onclick="toggleNight()">
+🌙
+</button>
+
+<button
+class="circle-btn"
+onclick="location.href='prapancha vintha.html'">
+➡️
+</button>
+
+</div>
+
+</div>
+
+
+<!-- MATTER -->
+
+<div class="container">
+
+<div class="matter-slider">
+
+<div class="matter">
+
+<p>
+మనిషి జన్మ ఎందుకు అనే ప్రశ్న ప్రతి మనిషి జీవితంలో
+ఒక ముఖ్యమైన ప్రశ్న.
+మనము ఈ లోకంలో ఎందుకు పుట్టాము?
+మన జీవితానికి ఉద్దేశ్యం ఏమిటి?
+మన ప్రయాణం ఎక్కడికి?
+అనే ప్రశ్నలకు బైబిల్ మనకు సమాధానం ఇస్తుంది.
+</p>
+
+<p>
+దేవుడు మనిషిని తన స్వరూపంలో సృష్టించాడు.
+దేవునితో సహవాసం కలిగి, ఆయనను తెలుసుకొని,
+ఆయన చిత్తం ప్రకారం జీవించడానికి మనిషికి జీవితం ఇవ్వబడింది.
+మనిషి తన సృష్టికర్తను తెలుసుకొని ఆయనను మహిమపరచాలి.
+</p>
+
+<div class="line"></div>
+
+<p>
+
+<span class="verse">
+ఆదికాండము 1:27
+</span>
+
+దేవుడు తన స్వరూపంలో మనిషిని సృష్టించాడు.
+అందువల్ల ప్రతి మనిషి జీవితం విలువైనది.
+మన జీవితానికి ఒక ప్రత్యేకమైన ఉద్దేశ్యం ఉంది.
+
+</p>
+
+<p>
+మనిషి కేవలం ఈ లోకంలోని జీవితాన్ని గడపడానికి మాత్రమే
+సృష్టించబడలేదు.
+దేవునితో సంబంధం కలిగి ఆయన చిత్తం తెలుసుకొని,
+ప్రేమతో, నీతితో, విశ్వాసంతో జీవించాలి.
+</p>
+
+<p>
+మన జీవితంలో ఎదురయ్యే పరిస్థితుల మధ్య కూడా
+దేవునిని వెదకాలి.
+మన నిర్ణయాలలో ఆయన మార్గదర్శకత్వాన్ని కోరాలి.
+మన జీవితం ద్వారా ఇతరులకు ప్రేమను చూపించాలి.
+</p>
+
+<div class="line"></div>
+
+<p>
+
+<span class="verse">
+యోహాను 3:16
+</span>
+
+దేవుడు లోకమును ఎంతో ప్రేమించాడు.
+ఆ ప్రేమ ద్వారా మనిషికి రక్షణ మార్గాన్ని
+యేసుక్రీస్తులో అందించాడు.
+
+</p>
+
+<p>
+కాబట్టి మనిషి జన్మ యొక్క ఉద్దేశ్యం
+దేవునిని తెలుసుకోవడం, ఆయనను ప్రేమించడం,
+ఆయన చిత్తం ప్రకారం జీవించడం మరియు
+ఆయనను మహిమపరచడం.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- BOTTOM BAR -->
+
+<div class="bottom-bar">
+
+<button
+class="bottom-btn"
+onclick="decreaseFont()">
+
+<div class="bottom-icon">
+A−
+</div>
+
+చిన్న అక్షరాలు
+
+</button>
+
+
+<button
+class="bottom-btn"
+onclick="increaseFont()">
+
+<div class="bottom-icon">
+A+
+</div>
+
+పెద్ద అక్షరాలు
+
+</button>
+
+
+<button
+class="bottom-btn"
+onclick="location.reload()">
+
+<div class="bottom-icon">
+🔄
+</div>
+
+మళ్లీ చదవండి
+
+</button>
+
+</div>
+
+
+<script>
+
+function toggleNight(){
+
+    document.body.classList.toggle("light");
+
+}
+
+let fontSize = 23;
+
+function increaseFont(){
+
+    if(fontSize < 32){
+
+        fontSize += 2;
+
+        document.querySelector(".matter").style.fontSize =
+        fontSize + "px";
+
+    }
+
+}
+
+function decreaseFont(){
+
+    if(fontSize > 16){
+
+        fontSize -= 2;
+
+        document.querySelector(".matter").style.fontSize =
+        fontSize + "px";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
